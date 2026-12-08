@@ -1,0 +1,27 @@
+{
+  "mappings": {
+    "dynamic": false,
+    "fields": {
+      "title": {
+        "type": "string",
+        "analyzer": "lucene.english"
+      },
+      "text": {
+        "type": "string",
+        "analyzer": "lucene.english"
+      },
+      "category": {
+        "type": "token"
+      },
+      "parent_asin": {
+        "type": "token"
+      },
+      "review_month": {
+        "type": "token"
+      },
+      "rating": {
+        "type": "number"
+      }
+    }
+  }
+}

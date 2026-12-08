@@ -1,0 +1,6 @@
+collection,source_documents,mongodb_documents,difference,status
+priority_products,300,300,0,PASS
+product_month,5987,5987,0,PASS
+review_evidence,6000,6000,0,PASS
+ai_sample,300,300,0,PASS
+validation_reviews,15951,15951,0,PASS

@@ -1,0 +1,4 @@
+category,evaluation_reviews,correct_predictions,agreement
+Clothing_Shoes_and_Jewelry,20,13,0.65
+Electronics,20,17,0.85
+Home_and_Kitchen,20,17,0.85

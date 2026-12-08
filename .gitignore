@@ -1,0 +1,52 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+claude_desktop_config.json
+
+# Raw and intermediate datasets
+raw/
+processed/
+exports/
+audit/
+*.parquet
+*.jsonl
+_SUCCESS
+
+# Local analysis artifacts
+eda_results/
+eda_final/
+threshold_results/
+figures/
+figures_v2/
+*.zip
+*.bak
+*.log
+
+# Review-level data and AI evidence
+ai/*.csv
+results/ai_classified_reviews.csv
+results/atlas_search_results.json
+results/duckdb_actual.csv
+results/duckdb_validation_detail.csv
+results/mongodb_validation_detail.csv
+
+# Cloud execution metadata
+results/engineering/dataproc_jobs.json
+
+# Old development scripts
+spark/03_eda_original.py
+
+# Operating system files
+.DS_Store

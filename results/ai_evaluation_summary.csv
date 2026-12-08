@@ -1,0 +1,2 @@
+evaluation_reviews,correct_predictions,incorrect_predictions,reference_label_agreement,macro_f1_observed_labels,macro_f1_all_10_labels,weighted_f1,observed_labels
+60,47,13,0.7833333333333333,0.7969535254018012,0.7172581728616211,0.8000429168532617,9

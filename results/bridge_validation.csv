@@ -1,0 +1,2 @@
+table_name,source_rows,parquet_rows,mongodb_rows,matched_source_keys,duplicate_keys,status
+bridge_review_issue,300,300,300,300,0,PASSED

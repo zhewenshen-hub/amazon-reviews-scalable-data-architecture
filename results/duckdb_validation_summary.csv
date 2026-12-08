@@ -1,0 +1,2 @@
+compared_keys,passed_keys,failed_keys,spark_total_reviews,duckdb_total_reviews,spark_total_low_ratings,duckdb_total_low_ratings,max_rate_difference
+20,20,0,15951,15951,2455,2455,0.0
