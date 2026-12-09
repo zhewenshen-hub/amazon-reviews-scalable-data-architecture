@@ -1,0 +1,4 @@
+category,product_count,missing_title,missing_price,missing_store,median_price,p99_price,max_price
+Clothing_Shoes_and_Jewelry,7218481,0,5759247,45486,22.59,335.0,59991.0
+Home_and_Kitchen,3735584,0,2456680,83518,20.75,563.0,99999.0
+Electronics,1610012,0,1083563,9520,22.91,1289.0,44630.0

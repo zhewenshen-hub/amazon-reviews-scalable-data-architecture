@@ -1,0 +1,301 @@
+review_key,category,parent_asin,review_month,rating,split,predicted_label,primary_issue,evidence,evidence_exact_match
+bf513b55aa1849edcd9b3d83aa18743cce32eb6ddb2913f16a64c3efd861e89a,Electronics,B082M94GY9,2023-03,1.0,evaluation,1,functional_failure,Would not charge.,True
+63dc096853ffe505f71cd02bef2386a4fab6c6122eecfc3b1c733b37c1597007,Electronics,B08M8Y6473,2022-07,1.0,evaluation,1,functional_failure,Does not work,True
+913356d8eb0f773bdfee5ccd72cabb261e8196cc9a4160f32cde019439a21cca,Electronics,B0C337TNGS,2023-03,1.0,evaluation,1,functional_failure,The app that connects them crashes all the time,True
+38af9bda45fbb52d414ef09f48c9db38eaa0e29f90acf77a6b265ac2a5e21475,Electronics,B0BXM4RTZ4,2022-11,1.0,evaluation,5,shipping_damage,Camera arrived broken,True
+7990c4dcc48b790aeb50a644e169b6d938b8ba1bb2500574201d4e09b0fbaf33,Electronics,B07Q5C4R5C,2022-11,1.0,evaluation,1,functional_failure,the touch screen did not work properly,True
+4193cc387f89e73c0d5c49225b166c0813007a48376ed60304e543c86fc3aa62,Electronics,B06VX1PKQ7,2022-03,1.0,evaluation,1,functional_failure,pressing the button does nothing,True
+4aee5a3ef3a5a40cb613414eb0e29550f3a1498fbb52cd41a6720b8ef24a3cd4,Electronics,B0C1VP1GGK,2022-02,1.0,evaluation,3,fit_sizing,Should be more specific for the lay-person to understand the compatibilities,True
+ee76718e1b120c9612ca14a1ecf7a979779f465c855b444f57aa08046aee2945,Electronics,B08F6GPRH6,2022-02,1.0,evaluation,1,functional_failure,Sync unit does not connect to my wi-fi network,True
+c9960bafbd8e0af126b08c5e6dba344f321c9a5ded616a71ba89b8284447f391,Electronics,B08P1GWQDB,2022-11,1.0,evaluation,1,functional_failure,it disconnects randomly,True
+5c1a82803fbbb6687f473c94eaef56f781e58b75827a85552a2b22c8520a9ea7,Electronics,B0BVYB9NVD,2022-02,1.0,evaluation,4,performance,got me from 9% to 22% battery,True
+93c31f7b6698aa006124ff3c494dbfbe11bdab2a7b84a8f76edb6b87ba38de14,Electronics,B0BS1615YC,2023-01,1.0,development,2,durability_quality,These lasted 4 months.,True
+8832750a8bc588e6361d3ff76e817b9ed6ac3413576211b8c2bcedc4a1ccfe7f,Electronics,B08F6GPRH6,2023-01,1.0,development,7,service_value,their customer service will make you jump through hoops,True
+33161df61052f16a34709d09e2b51ee82e747cc8859894a77a9386e95748d421,Electronics,B09YGYC783,2022-06,1.0,development,4,performance,volume low and tuner won’t stay on stations,True
+c6ad902d0375bc9d68c7cb8fdb2adda72071054291e3e8e857069872536e4302,Electronics,B01M0GB8CC,2023-03,1.0,development,2,durability_quality,Good headset but delicate cables.,True
+88708086c657e5c679fda25d003463a9c8b028af7e38d0578f39dbb2365791e8,Electronics,B08F6GPRH6,2023-01,1.0,development,4,performance,their motion sensing and recording capabilities are terrible,True
+145ea9f7c35b0da4b30b8f72693c46f24533ea0c471129aff8a45491df79e557,Electronics,B0BWD4WGJB,2022-11,1.0,development,1,functional_failure,The video stops every 30 seconds even if they are moving,True
+a47d8369613c2eb9f5e50e133db4f4bd160d2ae4ce9844da6abdac8f3564db41,Electronics,B0BCG125HG,2022-05,1.0,development,1,functional_failure,the charger does not stay in the mouse to charge!,True
+7331b3242e43342b85ce2a9149a7cdd170a850777cf7612f9d3fcd98e0cf225c,Electronics,B07TJLM1YM,2022-09,1.0,development,8,missing_or_incomplete,a charging cable was not included,True
+b2d4d5f8356652443b73961297dda1ad8a06e730f745cbc5dfdb3408f634702e,Electronics,B09ZTXZ1MQ,2022-01,1.0,development,3,fit_sizing,Does not work with all wifi.. specifically 5g.,True
+f54be17882ac3277a07d808d0185c62f4f8c20d68af27b852619a691c9f4c85e,Electronics,B08F6GPRH6,2022-04,1.0,development,4,performance,They take forever to load when trying to load the live footage.,True
+44066cbdbe91e5ea28cf63acbeb96b4df6b84be3b8d52e882486fc738d9bb9e8,Electronics,B082M94GY9,2022-09,1.0,development,1,functional_failure,sometimes I'll be clicking a button on the screen and nothing happens,True
+2a32210bda92a78cf67e63e73f18c8d31a6fb06da95c8cd416a0d827a8457d4c,Electronics,B096WPKZNR,2022-01,1.0,development,2,durability_quality,the materials were chipping away after just a couple months,True
+1e5a8cb2edd1221482fe5ca69a41e7d458243fa52c4ba2b8f8cbb5f1ebcefc18,Electronics,B09DFNGW8N,2022-03,1.0,development,3,fit_sizing,this new Smart Thermostat does not cover the holes left by Honeywell's leading device,True
+5d2d29b870d34602cdf6e22f8ba149c1659b4ab9752741cbcafdb004bd133f30,Electronics,B0BXM18YDP,2022-04,1.0,development,1,functional_failure,it was defective when delivered,True
+ed51f1628863fb69349d9560eda422af929741e0ec4b5718ddaa84e117ff3b3c,Electronics,B01M0GB8CC,2022-02,1.0,development,2,durability_quality,Did not even last 2 months before failing,True
+4ad5f93a7552e9cc8dea639fdcc40c838fadccbaa1372261b1066bf1ae7146bd,Electronics,B07N83RDMJ,2022-02,1.0,development,2,durability_quality,Case plastic fell apart within weeks,True
+2bb157b8e2c64258025b5da76fa3a72219fb73cec9f82d51935c7cd690cc3cf7,Electronics,B0BWD4WGJB,2022-04,1.0,development,1,functional_failure,The camera stops recording each morning.,True
+246f9af969fa46c6cd3333d97bf9144d8001f19b9a2fd73c815a3e33bd00c3fc,Electronics,B0BWD4WGJB,2022-09,1.0,development,1,functional_failure,My cords on the cameras don’t work,True
+0ddfb3dd16a9501f0abb985c881f8914086d8160673aebafb2a8d0a8f29cfb3c,Electronics,B08KXFRDZW,2023-03,1.0,development,2,durability_quality,It lasting for around 18 months is ridiculous!,True
+f9ea39d50aa9a298ecf4f5989a12d822dfc8e13c3fcb26c4afeb7552f7eb6fd5,Electronics,B0BZJ9BYZ3,2022-12,1.0,development,2,durability_quality,One of the cabinet doors was incorrectly manufactured.,True
+131b816bb510ff2c584bc7a9333ddd122236acea685c1ebfce309ed9536b41ec,Electronics,B0BZJ9BYZ3,2023-05,1.0,development,8,missing_or_incomplete,Parts missing,True
+1b9c1205f22df2d303062cda770dbda1e2c45686d207b927ed025d4fd9dbdc19,Electronics,B0BWD4WGJB,2022-12,1.0,development,4,performance,I am able to run past the camera (less than 5 feet away) without it ever triggering the motion detection,True
+5bb8a2ccd7c3f147d20598d67ce57c60841a81ab3bffdc565bd4be4fe2e478f9,Electronics,B0BXH6RB3P,2022-02,1.0,development,2,durability_quality,Didn’t work after a month,True
+43136aafefa42bf0471b292fdd972863e91a4570548db4a3209eedc054843c59,Electronics,B07QMWR9GZ,2023-03,1.0,development,3,fit_sizing,The fit of the top cover is too tight.,True
+6585c7cf068bf566cf9546b60a65a4b9c460f8dd39f5fd9b5ed488a6b6616f9f,Electronics,B00IM3P8GS,2022-07,1.0,development,1,functional_failure,Only worked once,True
+81ceb4c40f2920c756f11c0c939cee6d21cdd694be6acfe178e4e4ca179f3600,Electronics,B0BXM4RTZ4,2022-03,1.0,development,1,functional_failure,Every pic after never printed it just kept making a noise,True
+2809519637925fbf9b9f1b86782160934d7b29947a53cbe114209431b844e671,Electronics,B0B9WK8MCL,2022-06,1.0,development,1,functional_failure,stopped working after one day,True
+f29e9a313cf0a2cf9bf97bc8a18c4276bba2425d7c1a5c905971c42814bff906,Electronics,B09DFNGW8N,2022-10,1.0,development,1,functional_failure,This thermostat drops connection from my wi-fi every day.,True
+91923c2993564f1dd50b094d1cd9bb6c62a13f7b182725eb7d3cb7e99d675ad4,Electronics,B082M94GY9,2022-10,1.0,development,1,functional_failure,my mouse stopped working after an hour,True
+bee1caeda80eb61809cb455a017892d2fbc33650ae74dfc517a8b3476f9d4f07,Electronics,B0C337TNGS,2022-05,1.0,development,1,functional_failure,I rarely get a connection on both buds unless i open and close the case 20 times.,True
+fde222cd4cfec58e3821b628a20f4cfc7c0d7c7ab2d8cc24c36d63f64e007722,Electronics,B09M8N7YML,2022-10,1.0,development,1,functional_failure,The cameras will not pair after days of trying,True
+5ac18485d752041994b1e79f9e44f036a0a1fb229fce33cfec8097ec4060073f,Electronics,B0C6FQHNCL,2023-02,1.0,development,7,service_value,Support is non existent,True
+901ffb9127b7a8106c3186902c2cde86982b5a3e3f9440b2048af0fe134702d7,Electronics,B0BM2YG2K7,2022-08,1.0,development,4,performance,I do not recommend due to it has a delay with every category.,True
+fcdbebabda4210ff05157917f8680dabafd4cb18270fce7d67044eba5722356d,Electronics,B082M94GY9,2022-02,1.0,development,2,durability_quality,Stopped charging after 40 days since I bought it.,True
+b8df6911d55f4b7981a2f03d0ef68154e75233ce550e6b3f461919e924dca72e,Electronics,B00IM3P8GS,2022-08,1.0,development,1,functional_failure,Lasted one charge and no longer hold any charge,True
+c8814511fe432e7f86b1fe4df47cc00e73ac54e648faed3bed089e2aa0970130,Electronics,B0BM2YG2K7,2022-08,1.0,development,1,functional_failure,Barley worked.,True
+867f9abe23152b7dafc0cb271a22bc4a7197072ca5a63e6996c6759ba22763a5,Electronics,B08F6GPRH6,2022-05,1.0,development,1,functional_failure,I still haven't been able to make it work,True
+27627a384e94c09ef35ce05683f90084091117ce5e74f11aa471ff1197f7e772,Electronics,B09N72XPK3,2022-08,1.0,development,4,performance,Blurry images and very limited features without a paid plan.,True
+11162efee0037d0933896d1047cb46b96297d26de50da73dcb704a3c7a25d623,Electronics,B0BNKZPZV8,2023-03,1.0,development,1,functional_failure,I was unable to use the camera since the app could not find the device,True
+897f40a4f28a6934977ae91f6d83a6e50f679832ec762ba88c5f97d5592da0bf,Electronics,B08M8Y6473,2022-05,1.0,development,4,performance,It has to be recharged every other day.,True
+133d5a462e6eb5df9289fd9e303e0a911cc3833dd5e2730f641689721511d591,Home_and_Kitchen,B08K22FTF1,2023-02,1.0,evaluation,2,durability_quality,I've used it a handful of times and it has already lost its suction,False
+55698db481dc5acb9058085b9b06db1cebdb1bcc80f3cee2a80c0ffc8b625f48,Home_and_Kitchen,B07HF3X6Y4,2022-07,1.0,evaluation,1,functional_failure,Steamer leaked water the entire time,True
+1b8a2c210952e427f11b22f10cbff9d7bb0ddadeb1be0e70ca7b8510a288d828,Home_and_Kitchen,B0BT8GZVK1,2022-01,1.0,evaluation,4,performance,These towels don't absorb much,True
+f05d88624dbb83ac69aae48b2f4e2f20265eaac226baeebf72116a653ecc9e53,Home_and_Kitchen,B09X88RKYB,2022-04,1.0,evaluation,1,functional_failure,Already has a leak.,True
+1b336182527602e5893d2a1245a66ad0549c7ce3b4c8d4814f46c6c23f27cf17,Home_and_Kitchen,B08CXZ4CYX,2022-12,1.0,evaluation,1,functional_failure,"Ordered the replacement and it's the same problem, it deflates quite fast",False
+ccbb1d8a411fa7bff7b9b00a5ae8ed2568d1022c7657fb6d8536fda5e169d8c6,Home_and_Kitchen,B0C73WN9P9,2022-06,1.0,evaluation,2,durability_quality,on off switch stopped working after only 7 months,True
+473d3cbb93fc1c4bb84b8014a67de113e98936fe5d28ca83d6a79e59a989226f,Home_and_Kitchen,B0C2XBLXJ2,2023-04,1.0,evaluation,1,functional_failure,it would just not turn on,True
+78dfa08a3843689b23ab19c0d1f8a03cffef468628c8399d6cc74d2804fc00d5,Home_and_Kitchen,B0C5F1C875,2022-05,1.0,evaluation,2,durability_quality,The melamine cracks and wood splits,True
+9ac0b45be602306a21c9e08359cb9d8f6f57cd12e0d9aa99856b0f7004393995,Home_and_Kitchen,B08K22FTF1,2022-02,1.0,evaluation,2,durability_quality,Rechargeable battery dies after a couple years,True
+50d4927a651fa08041f16588ed3c01496757c6e8e6754810076836201065799d,Home_and_Kitchen,B082PZB69S,2022-08,1.0,evaluation,2,durability_quality,Stop working after 2 months,True
+eee683b080a7d27584f0ac6fc073de1053fc17bc16c5837a74b1cb563c625a1b,Home_and_Kitchen,B0BGLZXZQ6,2022-05,1.0,development,4,performance,These towels have so much lint after washing multiple times,True
+f78d460497b8c3665dc90af5204be9df2fb3e8cba5cac984e3786f62c317e7cb,Home_and_Kitchen,B0BSV27TC9,2022-11,1.0,development,4,performance,The battery life is awful!!!,True
+27d508d1212011a41b3459726c8eb8fdc0755c28b87f730cced4a261919c99d2,Home_and_Kitchen,B0BLZW3WVR,2023-03,1.0,development,4,performance,The coffee is not hot enough from pot or kcup,True
+80585761dd36f8f80c236ce7890ec721052d8ee00f43cd4d3fc83ab44e2b7739,Home_and_Kitchen,B0B3XY9SCS,2023-03,1.0,development,2,durability_quality,Both blinds were broken (chipped edges),True
+4f0b2c1000f750d9ff655b9e6485c1faa8322582ee47135d149dd5fc032ad285,Home_and_Kitchen,B0BVKBXGRG,2022-01,1.0,development,1,functional_failure,"The replacement came,  we got it out, fired it up and...it did the same thing!",True
+29fecac4be6c19aa04ff3d8d5430ba45f31f3506ab1da98980e60ada493024ec,Home_and_Kitchen,B0BQCHCHDH,2022-09,1.0,development,2,durability_quality,"The bag itself is very vulnerable, broke right after",True
+6eda806650e59aea35f0011a303a6051482e23d35e5427d72fc8392152665862,Home_and_Kitchen,B0C1VT1ZVS,2022-10,1.0,development,1,functional_failure,Broke first time using it,True
+610e1f5974a3b513e0eb86f25023fa86581cee99080e487e988ff1c407fa0399,Home_and_Kitchen,B0C4M1QBDR,2023-07,1.0,development,4,performance,When you use them lint sticks  to your body.,True
+d3d4d2c50d80b5eea260fb678bd0fdf7a08ec45e50aaf6876d1a9a783911fa65,Home_and_Kitchen,B0BT8GZVK1,2022-09,1.0,development,4,performance,"they don’t absorb water, basically at all.",True
+55b3fd5731e97afff77f3fc3a653e30e05416c29c72309fac703d074a82ef3a4,Home_and_Kitchen,B08XYD548C,2023-03,1.0,development,6,description_mismatch,Description incorrect,True
+6a36c920d09a394ac14443240699bab6fa2936df65d9949f4df1a345149b5b94,Home_and_Kitchen,B0BSV27TC9,2022-08,1.0,development,1,functional_failure,Never worked,True
+17b18c1825e3f8ddbc599fe9b05f3f514f979b3f44f878d359df5106c2b87f3a,Home_and_Kitchen,B0C4M1QBDR,2022-04,1.0,development,10,other_unclear,they smelled like rotten seafood,True
+00d92df6ef45a469f5debd9ce0772998511d4c25a5ed2b5991f7942bbad084d6,Home_and_Kitchen,B0C6JG23YM,2022-02,1.0,development,1,functional_failure,Worked for 2 hours then shut off and won’t go back on.,True
+9427d1ae550eea075c5f13378f0d80c08028aa4df081fc01f7a22b318a665e66,Home_and_Kitchen,B08K22FTF1,2022-04,1.0,development,9,usability_setup,I can't put the nozzle back on!!!,True
+30a7d5b35548043b4e2295cbc7c702f19bcbc4c6fb8b1ed8a17bd63ae7d98604,Home_and_Kitchen,B0BQCHCHDH,2022-07,1.0,development,2,durability_quality,easily tornable,True
+bba6655ab04df0d5f408a9fa05c74989d05e040e91cad0a73e51f9159b6504e3,Home_and_Kitchen,B09R8FMYL3,2022-08,1.0,development,2,durability_quality,I used this 3 days a week for less than 3 months before it broke.,True
+a21d90f9a4a5b1789e65756f78e522bd70cd5b1eb1390ad7746abb17b296e290,Home_and_Kitchen,B08XYD548C,2022-02,1.0,development,10,other_unclear,Way too soft flat,True
+a05a3754b67b49c1f4d77492644cd79373cdc42506ec66db13bd6ac82961903e,Home_and_Kitchen,B0C5DXV5HW,2023-05,1.0,development,2,durability_quality,This material isn't worth the money and cheap.,True
+008bbbaf2f20049ca5228ff9871d085c811d1e3d95b4a49b272324f98e6a0fd2,Home_and_Kitchen,B0B8D8NTW5,2022-08,1.0,development,4,performance,The suction power is really terrible,True
+e52ec78491f4accf035b6612cd4f617dcc508ccb75afd7b73f5d02f926072450,Home_and_Kitchen,B0BZJNL66N,2022-07,1.0,development,6,description_mismatch,Advertised as a 6 inch mattress.,True
+5080343490e90e440aaac8e397b1aaaf39aa1b13e5d12553b7a9e78305a859c1,Home_and_Kitchen,B0C2GQ8896,2022-05,1.0,development,7,service_value,I cannot accept poor customer service,True
+71dc2ff3428d6aefd190ae2221fda048b46b161a85bd719cc6a4a17ea3958754,Home_and_Kitchen,B0B421B823,2023-05,1.0,development,2,durability_quality,First redi shade fell apart after 2 months.,True
+16e3d3152cffb24ae80e99c3cd823c2a473630b0a4c70d7b8ab229b54aa311bd,Home_and_Kitchen,B0C5DVKKQB,2022-04,1.0,development,8,missing_or_incomplete,Was missing the screws and nails.,True
+181b5c801742cc32405f549cbcb8d661cf639f434c16ec48025845dddebd98d4,Home_and_Kitchen,B09W21CRYS,2023-02,1.0,development,1,functional_failure,The water tank leaked.,True
+45ec5d0867c2ad5b60577b8237f8d26290483eab198fccf8616eb86df4fe1c21,Home_and_Kitchen,B09R8FMYL3,2022-09,1.0,development,2,durability_quality,Worked well for about a month then completely stopped working.,True
+6b8acb12629810e1b32f7c88384f80d0ce36cd33f74b832e928a3800bf95ab24,Home_and_Kitchen,B0C2VLCNMQ,2022-12,1.0,development,5,shipping_damage,This frame arrived cracked in half,True
+1217e8b447b3730f06ee652dd491bd536a55b4e6671dd1345107f4ae084e81b2,Home_and_Kitchen,B0C21JDWWZ,2022-08,1.0,development,4,performance,No. It's not non-stick.,True
+e1524984f93cb4ef16521736a28025e753c2e731286df652d327ee842eb57035,Home_and_Kitchen,B0BSV27TC9,2023-02,1.0,development,4,performance,Very little suction power.,True
+93729bb6a3ad3248743ea58c6f4694376dc86229e1c68e9ecbce7784e1605787,Home_and_Kitchen,B0BS9YMXLD,2023-01,1.0,development,1,functional_failure,this one broke too,True
+de2edf7db1386ca1440fe70a0ff82338630a6593bd8236712f9281ae63f86913,Home_and_Kitchen,B08HP4LG43,2023-01,1.0,development,2,durability_quality,Screw holes were misaligned,True
+ebceab0ac1aaacfa3cb77140b56adb9d42ace752db6a4b5b24b0bb3d7c64a3da,Home_and_Kitchen,B07BR8YSP2,2022-01,1.0,development,2,durability_quality,Chair is falling apart,True
+4776486b772ad276747b2e7087827389984ffea77ff184db3a98dac0bb05644f,Home_and_Kitchen,B0CC9KQFLS,2023-08,1.0,development,6,description_mismatch,nothing like pictured,True
+155de350a49042d17415281a013e0bf0f585961f0e1ceec924ebb8d3decceacd,Home_and_Kitchen,B0C55QPXH9,2023-06,1.0,development,2,durability_quality,Pay that much money for it to last 6onths!!!!!!,True
+96724cbf3df86564a236db51965765e8074044da4bf27cb91e21226c471438fb,Home_and_Kitchen,B0C2XBLXJ2,2022-12,1.0,development,2,durability_quality,I’d rather spend more $ one something that will last longer.,True
+598c36dd4f8f31d916568a2e8ab1952ab6c9019fa3f03b6adcb998c3681dbaf7,Home_and_Kitchen,B0BNVNZT77,2022-05,1.0,development,4,performance,Thus far it has never been able to finish a cycle by itself.,True
+898ca40a09a29fc328133fcece01c302c0d4e82441a057dd23dd058d3ba0bc26,Home_and_Kitchen,B08XYD548C,2022-07,1.0,development,10,other_unclear,This was so uncomfortable!,True
+efe1c8954c62c1c7393a495746213bb54cadf0147f432698bb84586bfe4d6551,Home_and_Kitchen,B0C21JDWWZ,2022-08,1.0,development,2,durability_quality,Didn’t  last 2 months,True
+7bff42bad2acf61b36e0eb80511ca820f5e740b42c5ab221d375528ec219bec5,Home_and_Kitchen,B082PZB69S,2022-10,1.0,development,2,durability_quality,Lasted a little more than a year.,True
+855663ad222ca36d6a8092cf4aeb316b15ca20b69e3ce67faec6c1a66886f329,Home_and_Kitchen,B0BWJP1W4D,2022-11,1.0,development,4,performance,Takes 4 minutes to toast bread.,True
+4d6ff739ea71024b27b8e794b4c435779c62849e61f3ec9b60db3462f53f4430,Home_and_Kitchen,B0BXP7JC8G,2022-09,1.0,development,2,durability_quality,This set lasted approximately 2 months before the salt grinder abruptly stopped working.,True
+add769c3562904741dd963093ddf81cee2a1900094bc969c1ff869ad5e9ae115,Home_and_Kitchen,B07QW4QR67,2023-03,2.0,evaluation,4,performance,all the protein powder will sit at the bottom,True
+f45e86d2b584ad03a26d90dfa60aa9653d0d0067dedc9221de3f96e259f50a4d,Home_and_Kitchen,B0C4M1QBDR,2022-10,2.0,evaluation,4,performance,After using them one remains wet,True
+5aef0e35831bfcba8349ca8310f4174c9e996be946635d4340278b9a2b25fd71,Home_and_Kitchen,B09ZGTD5DS,2023-06,2.0,evaluation,10,other_unclear,Works just fine,True
+654516e48ab718e7ed037ff4bb0903c7fa86d56b1ca56754af4f70139962b5f5,Home_and_Kitchen,B0C4M1QBDR,2023-02,2.0,evaluation,2,durability_quality,"Cheaply made washed them, and they all faded out",True
+2426421953af23e61cc99420c5ff2b4139c9edd9abfd432f1a1db7ffe5a3c911,Home_and_Kitchen,B0C5F1C875,2022-09,2.0,evaluation,9,usability_setup,The instructions are a bit vague,True
+5532f1def4263344d95e2486773e3e9bb01786715cdee0058ac5c0578473322c,Home_and_Kitchen,B0C5F1C875,2022-07,2.0,evaluation,2,durability_quality,Flimsy. It's not worth the money.,True
+4fd2530f3c2608d7b2e9e8c42cda1aff2777622b2b95e1ac472bda4f24976f9c,Home_and_Kitchen,B0BP886B4V,2023-06,2.0,evaluation,7,service_value,you don't speak to anyone in the US,True
+a76a61f8b3f23430cdbc237bdde4d3208b605e84347b5a9594f7bf7367ef63b5,Home_and_Kitchen,B0BS9YMXLD,2022-10,2.0,evaluation,4,performance,the blending power was super disappointing,True
+43ef83520c7829535de531acff0a9c3ef1aca420361316c96bfa87014fc36336,Home_and_Kitchen,B08XYD548C,2022-05,2.0,evaluation,4,performance,My head sunk directly to the bottom,True
+04caa7da2546b8607712d8ee9bd79bfff4d50ee29f4cfed372d44882c317bab6,Home_and_Kitchen,B0C4CPL2RV,2023-03,2.0,evaluation,2,durability_quality,"within a week, they looked old and matted",True
+e8f3ce40dd019691348ced7358cb8caf73a30a8008906a4dd95e6d6d1de26a32,Home_and_Kitchen,B077S6KQ88,2023-02,2.0,development,2,durability_quality,We used it a handful of times and then it stopped.,True
+4c5ddf46b2494443cd302c2d914b3b0a10e90769701d7ae46ad8fb0c5d887e7a,Home_and_Kitchen,B09QKZ87Z7,2022-09,2.0,development,2,durability_quality,Kinda cheap looking after washing.,True
+3e32e0b6750affda6268551cbc2067c2618e24e0c6d5fd552bb21fb8dce0139f,Home_and_Kitchen,B0C21JDWWZ,2022-04,2.0,development,2,durability_quality,I loved this pan. Until I suddenly started sticking.,True
+898472c662fc674872aac2f330d5c27b94678e918b8c864c499914a069735d72,Home_and_Kitchen,B0C4M1QBDR,2022-03,2.0,development,2,durability_quality,One of the Burgundy towels had multiple large pulls,True
+ddd809863ed9e5ac6533961a50b92d99555d022a0d2bbec60dbfec062a46ec8f,Home_and_Kitchen,B0C4M1QBDR,2023-01,2.0,development,2,durability_quality,lost so much of its softness,True
+3e986635a2040d900fdc1b92f0642daa946822e349dbc0c2bbaa0e8f7525bf58,Home_and_Kitchen,B0C21JDWWZ,2022-07,2.0,development,4,performance,the handle which is not insulated and gets very hot,True
+904f1e7d415762b374d3f78e78280f6f50f0b588ad3ed6680539ab51989535c2,Home_and_Kitchen,B0BT8GZVK1,2023-04,2.0,development,10,other_unclear,Ok but Very rough,True
+4ac597e98ce0d117533605f1e23e29a81b9b599a2cd5055d779e3a2789e36f60,Home_and_Kitchen,B0BQCHCHDH,2022-03,2.0,development,1,functional_failure,Literally only worked for an hour before it started inflating again.,True
+341341616fe6dc310877b8ed9a162ca7ea6c96cb68400635560c033774c24bba,Home_and_Kitchen,B0C3YMV133,2022-12,2.0,development,2,durability_quality,I’ve only had this product for a year and it is now broken.,True
+2c776f6a8eae17b701fd9c060034effc11bafc78bd49bd7c4304a4d940464443,Home_and_Kitchen,B09BNYQ1XG,2022-11,2.0,development,1,functional_failure,3 of the bags lose their vacuum once sealed.,True
+f358fc76d076c97cbf67278dd5c1db620070e4295098bae01b483021816bc83b,Home_and_Kitchen,B0BVG7WXS2,2023-01,2.0,development,3,fit_sizing,Doesn’t fit Men  shoes 9 1/2 or larger,True
+1db41edb77a509f8aca2b395183b309045cf529a558b9bc346db7b942cd447cd,Home_and_Kitchen,B0CCBL1PQX,2022-07,2.0,development,2,durability_quality,it only worked for 2 weeks,True
+50adfcbb777bbdfb1ef02b2e593d3cacd906f028752169d13515fe1089141a91,Home_and_Kitchen,B0BQLF2WMN,2023-01,2.0,development,1,functional_failure,the blender broke after two days,True
+0936494440b61a8ae2df27fa8170030a910dbc929d291f03eca944da656fdb9e,Home_and_Kitchen,B0C5F1C875,2022-09,2.0,development,5,shipping_damage,It would be a far nicer product if it had arrived in better condition.,True
+ae62d5e068c81a25ba30cc5a33916ac75227ef1c51ee5e9dbae7121b5831e455,Home_and_Kitchen,B08XYD548C,2022-04,2.0,development,4,performance,"No support , too little padding, does not spring back",True
+a00683fbd28cf595fd1a32a26bb5d5f3cd54fdc9d1a7286a4dfdcf0312105926,Home_and_Kitchen,B0C5DXV5HW,2023-02,2.0,development,5,shipping_damage,Because it was not package correctly it's a little damage,True
+c9041291d23fa26c6d0e20994656f1a135e175ffc72b171cbd2753977c7760cb,Home_and_Kitchen,B0C69H5M73,2022-06,2.0,development,2,durability_quality,Product material inany cases was poor,True
+25781e4ffbc7f9ba98f2914485433fd1657587048e43a7f375bcb99154f6e14d,Home_and_Kitchen,B083Y74YVV,2022-11,2.0,development,2,durability_quality,then all of a sudden died and just never would turn on again.,True
+3c964cabb50229396e84682072f04de00c8b248ad8d6d0365f0e61672e58860d,Home_and_Kitchen,B0C21JDWWZ,2022-05,2.0,development,10,other_unclear,likely used at least once.,True
+814860d81b77cc67c30f21fbfc6903ef574301f05e12b14b24e3f8999d167a97,Home_and_Kitchen,B0BNVNZT77,2023-06,2.0,development,2,durability_quality,After a year it stops working.,True
+34ece061d3e194e40ca4057e0b5deee9e565603836cc4e7115996d048fcdbde6,Home_and_Kitchen,B0C5F1C875,2023-03,2.0,development,2,durability_quality,Boards and shelving started breaking and splitting while I screws it together,True
+942dce84783bc84aeb3e2131774aa2b1ac8ca7198f69eae5128aecc3138f9ca7,Home_and_Kitchen,B09R8FMYL3,2022-07,2.0,development,2,durability_quality,it broke after using it for a couple of months.,True
+2f9f532e32997b3a738aae00b5e431779d6971dcebeb40c255135411e17ec838,Home_and_Kitchen,B0B421B823,2022-12,2.0,development,2,durability_quality,all of the string broke,True
+8f860209c2088e1f3436f5584ddb753a3c648159962507000f69cd2875668d92,Home_and_Kitchen,B09PHCFJ3W,2022-06,2.0,development,4,performance,it tends to build up toothpaste  in the dispenser area and make a mess inside.,True
+4a722f9d1e1ba175627ea1ad553fdeb98de70cfc0c1e69a3a81c20b687190e02,Home_and_Kitchen,B0916GVLM5,2023-04,2.0,development,4,performance,It doesn't cut the top of the can smooth.,True
+b1440dd8e037ddc5528132cc0c388f33eaaf1c7e8215591c6fe8c5ced093a28c,Home_and_Kitchen,B08H4WMK37,2023-03,2.0,development,2,durability_quality,Quit working after only 2 months!,True
+202653700dc2efd033771cd2c662693458a6599611fbe30a3e36bf2cbcb63872,Home_and_Kitchen,B0C69H5M73,2022-07,2.0,development,2,durability_quality,These are cheap and the lid to one of the pots is scratched when I got it.,True
+c692eb22fda43e09b0840acbd1f41a9bc9a4d4faf6ab26e84e828ed288fe67fe,Home_and_Kitchen,B08HP4LG43,2023-05,2.0,development,4,performance,does  not  have  back  support,True
+4c572561eff876312a37a65eae12c5067de72e41bb83f48532700442f27ffac4,Home_and_Kitchen,B09X88RKYB,2022-04,2.0,development,1,functional_failure,The second one won’t hold air.,True
+c546961b777c1efcca2459403042671a73490f5baa8e4c94cc897731a652d873,Home_and_Kitchen,B0C5DVKKQB,2023-01,2.0,development,3,fit_sizing,they are 1/2 too long.,True
+ca0661c6625ec39060e61f453d8fe4c61bd501d2aa70959a4bf9ed84b8edfb3d,Home_and_Kitchen,B0BWJP1W4D,2023-01,2.0,development,2,durability_quality,it’s slowly deteriorated in it’s ability to toast,True
+177773ed7aa5fbb082686aa2fc044d00761743a582f125e74d176ee5c93d1c35,Home_and_Kitchen,B0C21JDWWZ,2022-09,2.0,development,2,durability_quality,smaller pan has deep scratches in burner side.,True
+342ea60924ce7ed7efa035c7abbbdfa00a7948e73225ff1e47615803757d4034,Home_and_Kitchen,B0CCBL1PQX,2022-10,2.0,development,9,usability_setup,The reusable filter takes scrubbing to clean.,True
+0cf3a04b041b6e933309e08d648c3fc932ce0dbb46af7c2446712c368fd1e457,Home_and_Kitchen,B07M9XPWXT,2023-01,2.0,development,5,shipping_damage,One of the tables in the stand was broken when it was delivered.,True
+31987d25e48dc8f9a931d0a3410e63dd0589d774be074e5a65dccbdc15be4bd4,Home_and_Kitchen,B08XYD548C,2022-03,2.0,development,4,performance,not much better than pillows at a hotel.,True
+153d600dd4d59a01382ed6945e110fe8ead586d068291738297fbaa294e7ffb8,Home_and_Kitchen,B0BXJ3WR3T,2022-12,2.0,development,4,performance,the curtain doesn't hang properly,True
+46378bf84b7aae6e15101d81aa7c4ae08ed259437760fbae7c26c87b08529496,Home_and_Kitchen,B0C2XBLXJ2,2022-09,2.0,development,2,durability_quality,after 6 months I have to run it twice to get the same thickness,True
+b1ffe8d17d0812616886b2b4abe3778dc3b98acb4e3eec4c93af0ad800453736,Home_and_Kitchen,B0C78W9WYV,2022-08,2.0,development,1,functional_failure,Didn't work with batteries nor with plug.,True
+0362642d80f6c5dded5c163556fd7eeea15e6822aa2a8e5328f9135b67cd26dc,Home_and_Kitchen,B09X88RKYB,2022-09,2.0,development,3,fit_sizing,Unfortunately the queen size is not really a queen size.,True
+38dabd45f533c981223f2272307387155f173d78ba2dbfb22182dda89abbc635,Home_and_Kitchen,B0BVKBXGRG,2022-10,2.0,development,10,other_unclear,received a dirty used grinder,True
+ff37db8b5a6eb74ec94f0bc8a5ec3fe200be29a01c7c2441d2012536de762639,Clothing_Shoes_and_Jewelry,B074TWL5HV,2023-05,2.0,evaluation,10,other_unclear,The wires on the side and the underwire are painful.,True
+bee8b3da43c62a871c7426197215da935a0cbf610e4ea2ca74cfda8ca3a1c5b0,Clothing_Shoes_and_Jewelry,B07PYB8F1G,2022-04,2.0,evaluation,3,fit_sizing,clearly have two different sizes in the same package,True
+69b719be09ef79828dce15514942c7a3462b1576661c20243cc0fc8442bd73fb,Clothing_Shoes_and_Jewelry,B0BYYRC87J,2022-01,2.0,evaluation,10,other_unclear,"Heavy, clunky and make my feet hurt",True
+b0ef4a27be769b8cfb8a0628e66b4b6f33999bb6f725032f9cec05b8088a83d6,Clothing_Shoes_and_Jewelry,B0BG7N1JCT,2022-04,2.0,evaluation,10,other_unclear,I wouldnt wear them in public,True
+ffc3ef8398962d14f442dbc471f6b7146c5cd91252e2a89f71d4fb687d420394,Clothing_Shoes_and_Jewelry,B07JPYSNDP,2022-10,2.0,evaluation,2,durability_quality,they wear out very quickly,False
+1543784c7870de0fd742976d1b6ef7da65c6b85eb32783b371a8701cef5fb6c0,Clothing_Shoes_and_Jewelry,B08W788HPF,2022-09,2.0,evaluation,3,fit_sizing,Fits poor elasticity weak,True
+967bf30f3567324ce626b6186116330db5c5845d5d2ad6cf9066cbab7f7a2e89,Clothing_Shoes_and_Jewelry,B08D3J5JKG,2022-02,2.0,evaluation,2,durability_quality,The shirt fell apart after first use.,True
+615a918c818cf7832b64ba354227a91aa9fa1714934fd8e59fde1b3a5a0507b1,Clothing_Shoes_and_Jewelry,B0018OMK82,2022-10,2.0,evaluation,3,fit_sizing,Too loose below waist,True
+39d323b8d21cd5d1bd213d4f64a9b952c9735b38e808b346b6757a2217cf8140,Clothing_Shoes_and_Jewelry,B08YJY5KW5,2022-08,2.0,evaluation,10,other_unclear,guys want something a little thicker/comfortable,True
+34396f0db29c5860931ea7315e03e068346231facca6acb52057d9e475743c9d,Clothing_Shoes_and_Jewelry,B08ZJWTCDR,2023-07,2.0,evaluation,3,fit_sizing,I ordered sweats in XL but they fit very tight,True
+7a90c2f0976236dd6647386f997f5576fdd1c6bd34424245f6cb553baa16c484,Clothing_Shoes_and_Jewelry,B07RJ852PF,2022-11,2.0,development,3,fit_sizing,panty hose three sizes too small,True
+8f69358f47ab158c56428591bcf7b7c02d5775130722a2fece4108fbd6d7c87e,Clothing_Shoes_and_Jewelry,B0BG7N1JCT,2022-04,2.0,development,4,performance,"they are thin, less thin than a hanes but not enough to justify the cost",True
+57170fb5866e154cdb4f0bdba4c149a78e733f9380c05fb6ef2fb9cd5031ec3e,Clothing_Shoes_and_Jewelry,B089XRLYJT,2023-01,2.0,development,3,fit_sizing,I am a slim 34 and these were Way tight.,True
+5be66f391b85a2d5cb6c291d4c09e797c57a520824d18b85acfde826a9b0cc37,Clothing_Shoes_and_Jewelry,B01I21CI30,2022-04,2.0,development,2,durability_quality,The stitching on the side of the garment completely unraveled after one use.,True
+f4431ad4a3a1ff4211c9ad2da295acdead45a7f6c4ef8104a766feebacae2a1e,Clothing_Shoes_and_Jewelry,B01I21CI30,2022-01,2.0,development,3,fit_sizing,This was tight and shrunk considerably after washing.,True
+acbafbef2864d8f1d144b66e62197ab964ed657efbfcb839eacab2debc5c0cf9,Clothing_Shoes_and_Jewelry,B07PYB8F1G,2022-04,2.0,development,3,fit_sizing,I got a large which is my normal size but they was to small,True
+924432211ad9a5c3500c04662d78481bf4552666e029c2905b828d8acc010bd7,Clothing_Shoes_and_Jewelry,B0BG7N1JCT,2022-01,2.0,development,3,fit_sizing,they they shrink like crazy,True
+2bf85207ef3a13d9d5fba03c671059e89c5c3ae6cc1356ec3cee84f970d5de48,Clothing_Shoes_and_Jewelry,B07Z6J5N6Y,2022-08,2.0,development,3,fit_sizing,Runs small,True
+30a166bacc1e3eba72b1f988c5e771570d328178400f403178673c5fac0b4140,Clothing_Shoes_and_Jewelry,B01AYFTRJA,2022-03,2.0,development,9,usability_setup,But is very difficult to set.,True
+7b463195a84eef4d071fe3e43c3a4ebada6b19af0b3388628b23fa4122b02b58,Clothing_Shoes_and_Jewelry,B0BN9DY5FV,2022-06,2.0,development,4,performance,these barely offer any compression,True
+01dbee64c13e73eb7b09a0b07113cf5332c81cd4be41ed486e5b622612287d35,Clothing_Shoes_and_Jewelry,B0BX3VVR1V,2022-06,2.0,development,4,performance,Expected softer more cushion when walking.,True
+78525cbbe54cc2fc2acef588efe3cf693b8f1313968c06dc6726560ee92df88b,Clothing_Shoes_and_Jewelry,B0C5NBMPXV,2022-10,2.0,development,6,description_mismatch,Not like the photo,True
+102c10c0cb560c3c7ec96acd6a7f0ad6b0bc1d13a34bfe9333dd6c6c0dbc15f8,Clothing_Shoes_and_Jewelry,B089Y37G5Y,2022-07,2.0,development,2,durability_quality,one of the straps broke within 2 weeks of lightly wearing them,True
+ff98ea69a2a45ddd6cfbbe5576e5420e863a43842d8112b6896f212700550957,Clothing_Shoes_and_Jewelry,B07PYB8F1G,2022-03,2.0,development,6,description_mismatch,The picture showed panties in diff prints and shades of purple.,True
+ed40bde3889b784bf7435c7df5c2b330258107dcc6b43c6141448a5569ddee20,Clothing_Shoes_and_Jewelry,B08W788HPF,2022-06,2.0,development,3,fit_sizing,Poor cup size.,True
+bfffb8c24e8612b622557973f673d0fdb71bc7836d04d2b7be839f5177aa0de4,Clothing_Shoes_and_Jewelry,B0951MFSV9,2022-10,2.0,development,10,other_unclear,The straps are definitely uncomfortable and plastic like crinkly.,True
+54613950f87d8dc8def8dbb37502af82fe2644649725f9827425aef977b968c9,Clothing_Shoes_and_Jewelry,B091FGLQBB,2022-12,2.0,development,2,durability_quality,The material is a thin plastic.,True
+4a32e9fe8b728b260bbf99e0ec03331d6dcf3958112a1ad3f31ac167ab5773a1,Clothing_Shoes_and_Jewelry,B09MBP5NKC,2023-04,2.0,development,3,fit_sizing,After wearing all day it seemed to loosen up a bit,True
+28a706a9997b2d200b036c759e64f34dc05c1953d4ec95b9e60320ab435f843a,Clothing_Shoes_and_Jewelry,B0853BRFSQ,2022-05,2.0,development,2,durability_quality,bag tore as well as the zipper,True
+5b42a66fe839e86116d86b677be888ba7ffe56321daa48a4afe3311e09ce1f17,Clothing_Shoes_and_Jewelry,B08WKZNFG2,2023-02,2.0,development,4,performance,doesn’t do a good job of holding up your pants,True
+e7cd61725d30dbddd13992b9078a0b022bb4021fece6a4925c157b6e3f98e81e,Clothing_Shoes_and_Jewelry,B0BHT59DKM,2023-05,2.0,development,2,durability_quality,"on its 6th use, the zipper that allows you to expand the bag busted off",True
+97c37e11f7c5ce903d6260bea5f0a9d8a42f827a26f3716d894601d5770f3d02,Clothing_Shoes_and_Jewelry,B0B7BCQ5TH,2022-11,2.0,development,3,fit_sizing,Upset to discover the plus size has gotten smaller.,True
+33ab2804a6d601da88f497906c067df547811971ae0c57b1870b304cb98441f2,Clothing_Shoes_and_Jewelry,B08W788HPF,2022-01,2.0,development,4,performance,no lift support at all,True
+c83d50231d480ed278baa709235ad2d7c97f6293e1a9115a32381405d7d06eab,Clothing_Shoes_and_Jewelry,B0B5VTYMLP,2022-06,2.0,development,10,other_unclear,Not a comfortable bra,True
+0784bedcfc8753f1126c40c5a976f45f4f0bff86fa5722be2d962879976bac41,Clothing_Shoes_and_Jewelry,B0BG7N1JCT,2022-05,2.0,development,2,durability_quality,Thry lost 50% of their color after the first wash.,True
+7900f1595b54fce4c812f91747e69967f2d0c69195c8ce8110b2c02768bb1a08,Clothing_Shoes_and_Jewelry,B07FXSH766,2022-11,2.0,development,3,fit_sizing,These shoes were not true to size.,True
+719bca04abc467839445a61508cb160e0ace36fd1225e07568bfe8f58ae5a6f2,Clothing_Shoes_and_Jewelry,B0018OMK82,2022-02,2.0,development,2,durability_quality,Only worn maybe 5 times in the last couple months and the crotch  ripped out.,True
+8f1cf89948075224e7a964626de2c507e99fe09bdec50b1319b0d895eed4530f,Clothing_Shoes_and_Jewelry,B0BZWZSM7D,2022-07,2.0,development,2,durability_quality,This belt lasted just three weeks and fell apart.,True
+f4c5c2ea57cde80746e98dc1feab063a29746d86d93d201b8e9dc1d96cf59b46,Clothing_Shoes_and_Jewelry,B0BN9DY5FV,2023-01,2.0,development,3,fit_sizing,the L/XL is a medium at best,True
+a1de3ce21fdf4fc5f83313971deebb28f8a3e4b2d2ab1f920b3bc82f7e3abb92,Clothing_Shoes_and_Jewelry,B0BFXSYQDS,2022-12,2.0,development,6,description_mismatch,The description said clearly that there is a drawstring closure.,True
+b9158851a5ddbe583f50ff92b7eb9ae622428dcf7f3eb5bdec22bf79b64f68a1,Clothing_Shoes_and_Jewelry,B07DRRV34R,2022-05,2.0,development,3,fit_sizing,The neckline is way too large.,True
+f99e38f831d86c5630d5c16cf3760927456cd2bdf0845da79607c10053bbc06f,Clothing_Shoes_and_Jewelry,B0BNNNQ91D,2022-10,2.0,development,2,durability_quality,2 of the wheels won't turn,True
+8eba3ef7cece1e8d585cd9cdc1bb5584bde257313e3dc7fe0ee052aa1753f75b,Clothing_Shoes_and_Jewelry,B0BN9DY5FV,2023-03,2.0,development,2,durability_quality,the colored threads were cut and tied off in numerous places on the inside,True
+1cd69fd78e4bb093999adbdfa397003ccbec2b5b66852c6592c0ff32926ebeac,Clothing_Shoes_and_Jewelry,B07FXSH766,2023-05,2.0,development,3,fit_sizing,the size is two numbers bigger that my regular shoes,True
+bcd81a0b356c295672020d3640f809ece746f9501070b56808ffff33e88bd6f7,Clothing_Shoes_and_Jewelry,B0C5TFFWNQ,2023-01,2.0,development,3,fit_sizing,this large tank fits like a boys small,True
+f8b8ab1fe7621ebe2ac4f3ae6d359d83dbf3aea902da7405524e1da0bd33c55e,Clothing_Shoes_and_Jewelry,B0BFXSYQDS,2022-10,2.0,development,3,fit_sizing,It was really wide and very big and the legs were too short.,True
+43587362b4024db47c18e4839c17bd57cd497d5e6b06fa11a0f15cd6c009a4c5,Clothing_Shoes_and_Jewelry,B08W788HPF,2022-03,2.0,development,3,fit_sizing,it was much too big for me,True
+5143f857b3a0b397ff0173bd4d97748f11549e243c97645acbb68de57f684762,Clothing_Shoes_and_Jewelry,B0B7BCQ5TH,2022-09,2.0,development,3,fit_sizing,This barely fit. Very tight.,True
+837affef148d13f0fa114a1190f75445e703b4072db791508f3680858c0e26c8,Clothing_Shoes_and_Jewelry,B0B7BCQ5TH,2022-03,2.0,development,3,fit_sizing,I am usually a size 6 so I found them too big,True
+485e8229a8611585b3417c18c21d622df8c39e22d40020f9eb3798f1ee57f1f4,Clothing_Shoes_and_Jewelry,B094MKF2NZ,2022-04,2.0,development,10,other_unclear,they are actually quite stiff and chafed my ankle bones when walking,True
+0dc703778e85bb1d1c8e8f09efd503ce27ec6417126c74f5afdcf7598f815466,Clothing_Shoes_and_Jewelry,B07RJ852PF,2022-11,1.0,evaluation,2,durability_quality,very cheap feel,True
+9f07f1726368fa551590c3f16b27a22e6fc4d7d5579ff5feb9eae73cc0814bfb,Clothing_Shoes_and_Jewelry,B0C5NBMPXV,2022-11,1.0,evaluation,6,description_mismatch,The shirt was supposed to be black and it looks green,True
+ef36b536b7323e5cdfc9615d46d23a918557bd68041b362d9325f5f21ee7c692,Clothing_Shoes_and_Jewelry,B08HS712ZB,2022-09,1.0,evaluation,3,fit_sizing,I ordered the largest side possible and could barely get it over my shoulders,True
+3499c038fc2f621b887f6e847472a34e9cd570ffaa66c5accdbd891051bbf81b,Clothing_Shoes_and_Jewelry,B0BLN29R4S,2022-09,1.0,evaluation,4,performance,No support,True
+c71abba87eac1c2bb12501f288b8464f58cd89dd7352f6ee59ac4aa5da2063ca,Clothing_Shoes_and_Jewelry,B00FT71IMS,2023-03,1.0,evaluation,3,fit_sizing,they were HUGE,True
+bc393a7cbb122c84b2374561454b91ae9daf063b6348b6b13cc710fbbc29aca5,Clothing_Shoes_and_Jewelry,B07Z6J5N6Y,2023-02,1.0,evaluation,10,other_unclear,Very uncomfortable fabric that may cause rashes.,True
+c4bd98f3bea1d643d24b1c2935c46bfa750bc4900bdda2c855622347ba350974,Clothing_Shoes_and_Jewelry,B07Z6J5N6Y,2022-11,1.0,evaluation,2,durability_quality,Each pair tore within the first or second time I wore them.,True
+08e4fab72a810534ebb6b0999f083bdf8de17da8a93e0c13c49daf6378ff371a,Clothing_Shoes_and_Jewelry,B08LDBK6WW,2022-02,1.0,evaluation,2,durability_quality,Literally broke 5 days after return policy ended,True
+986126e735e4494114cdcd4ec388c177694b2c3fe22e9c08b6e3310e3a2313c3,Clothing_Shoes_and_Jewelry,B09K5MCTZC,2022-07,1.0,evaluation,10,other_unclear,very painful when taking off!,True
+f878fa59faebece99c129a86a5f28aac9301a625141116b35c807468f4660613,Clothing_Shoes_and_Jewelry,B0945GGW4Z,2022-07,1.0,evaluation,3,fit_sizing,not at all true to size,True
+24e060fc15a51f37f45012caef9ff7184f2e00d27253ece982a73336a571f22f,Clothing_Shoes_and_Jewelry,B0BN9DY5FV,2022-07,1.0,development,4,performance,Unfortunately they weren’t compression for me.,True
+02c1df1ac3b6f342987807bdec62664d63da284f4788f186a0ded8079d04b270,Clothing_Shoes_and_Jewelry,B08547YT37,2022-05,1.0,development,1,functional_failure,the extension handle is stuck in the full extension,True
+01828c9786ebed928ca5b3e5f391d4687fcee29651260778fe70abad247f7c81,Clothing_Shoes_and_Jewelry,B0C5Y5NC8M,2022-06,1.0,development,2,durability_quality,El pantalón tiene un gran defecto en la cremallera,True
+6fe915e3ad6df3ec0293a294c4bed09948bee02d65f46b9eeb0bc550e2e5f068,Clothing_Shoes_and_Jewelry,B0BH113WW9,2023-02,1.0,development,2,durability_quality,"made from very rough, almost transparent fabric",True
+92b135a39e61a63093e623ecac0d68d81bcc3051992ac61758f220c565109d9a,Clothing_Shoes_and_Jewelry,B08HS712ZB,2023-07,1.0,development,3,fit_sizing,Fits small and no support.,True
+3b088d90cdf70198c6bf97bbad2b257db6bb37702ba5a87365339c4f2fcc2e82,Clothing_Shoes_and_Jewelry,B074TWL5HV,2022-05,1.0,development,2,durability_quality,the wire came out and poking me,True
+bc125df2176b3f2e88d29bf94807055c1cfd346441c982c44bce467d2966d2b2,Clothing_Shoes_and_Jewelry,B0C5Y5NC8M,2022-02,1.0,development,2,durability_quality,jeans ripped in two days,True
+aa01bac654ac2dc67a418d3723de34152ae2c376f188c5085b4595875effc202,Clothing_Shoes_and_Jewelry,B0C5NBMPXV,2023-07,1.0,development,2,durability_quality,Overall very poor quality.,True
+406dcaafb969114eb757bf9d793fc872ec2055871aa9831ac5985a576ddf11f2,Clothing_Shoes_and_Jewelry,B0C5NBMPXV,2022-12,1.0,development,2,durability_quality,tiene hilos sin cortas por dentro y por fuera,True
+f4767ceb276cae450239a0ca01a9949402b5f4479b314cd38515d37b72e48192,Clothing_Shoes_and_Jewelry,B0C5436PJY,2022-05,1.0,development,3,fit_sizing,they were too small and things were falling out,True
+add2c51bd94a5cf81ea951249358ac88b571678620b07a65f34b5a5e6878c401,Clothing_Shoes_and_Jewelry,B094MKF2NZ,2022-01,1.0,development,3,fit_sizing,Sizing is poor,True
+113bd0f44e4155dc910820a0bb81a434e25302386413f940685f55fa323f7b37,Clothing_Shoes_and_Jewelry,B0B5VTYMLP,2023-03,1.0,development,3,fit_sizing,Need to send the bras back they don't fit,True
+b650a404a026b8c8aa97ea6718621e792dc4252e99bd399629be29d55cf2f573,Clothing_Shoes_and_Jewelry,B0853BRFSQ,2022-08,1.0,development,2,durability_quality,Before I got back home the zipper had come out of the bag.,True
+a848ae7204ea19ccb7561e9c3b75895533d77601ef3b5c5687b7949ff5c6dc9b,Clothing_Shoes_and_Jewelry,B0BNNNQ91D,2022-06,1.0,development,2,durability_quality,the handle broke the first time I used it,True
+c0837c78ffb822fe002ddeb90878178f958f7e10c3a2b5c56a59c1dea27e9ba6,Clothing_Shoes_and_Jewelry,B0BN9DY5FV,2022-06,1.0,development,4,performance,offered little to no compression,True
+af10e18f014062cdc1c22b3a4660eebf025465d03704cfa9b07a2b932ccaaf69,Clothing_Shoes_and_Jewelry,B07DRRV34R,2022-04,1.0,development,2,durability_quality,Shirts poorly sewn together,True
+6bd1367109bd191a3e5f7248652ad9c2c16b0033c0ffc06b1ebc659034cb239a,Clothing_Shoes_and_Jewelry,B0BTZWX5DT,2023-01,1.0,development,3,fit_sizing,they shrunk TWO INCHES,True
+558f32af816d1f25119bb633cc34309bfe191043b84533b6f0603ec8fc17c963,Clothing_Shoes_and_Jewelry,B0018OMK82,2023-06,1.0,development,2,durability_quality,both ripped on the exact same spot on the back,True
+5bc3274cda9508e0cfe938b31795e1dc236a7e0c7d0d7dc15defb06b1ac7bfe4,Clothing_Shoes_and_Jewelry,B07PYB8F1G,2022-05,1.0,development,2,durability_quality,the elastic was frayed on the one pair I removed from the package.,True
+5d1440fa2ef765bb7da4bebf1ef564e88156beb9802a7e7e30a29e15e2b6b2e3,Clothing_Shoes_and_Jewelry,B0BGZ56RR2,2023-02,1.0,development,6,description_mismatch,Says in the description that it is 100% cotton.,True
+0ecf372dd806a5d80c8e8d0082bb0e8ce700017bf022305ef7f209f641923031,Clothing_Shoes_and_Jewelry,B07Z6J5N6Y,2022-05,1.0,development,2,durability_quality,Fell apart within first few weeks of wearing/washing,True
+4dd0aee708fb110ab217c94ce24825fc06d77e2f827c47e863e2f6b21a72fc11,Clothing_Shoes_and_Jewelry,B07JPYSNDP,2022-08,1.0,development,2,durability_quality,Cheap made wore once have holes already,True
+b4d9522e47c66f23cf94b1798d91496f5cb1f7ec24f02e0f374eabd9c261161e,Clothing_Shoes_and_Jewelry,B07JPYSNDP,2022-05,1.0,development,10,other_unclear,I felt like I would end up stepping on the fabric rather than the sole.,True
+651c94de49e79b7abc8a0463226cbfe8948d7344b25e3b7ce72b6f6bffbb35e4,Clothing_Shoes_and_Jewelry,B0BFXSYQDS,2022-01,1.0,development,10,other_unclear,Too warm,True
+c00630bfb4d29bd18665c81e1453b9c4c2ff1ae1926ceac009c26bf42e4cc65f,Clothing_Shoes_and_Jewelry,B0BFXSYQDS,2022-11,1.0,development,3,fit_sizing,Just ran much larger than I expected.,True
+600781a84115d2da7515fe2bc73c45fafa6ff3d9de838213aca27db40e33ca00,Clothing_Shoes_and_Jewelry,B07JPYSNDP,2022-03,1.0,development,3,fit_sizing,Too big.,True
+32eb5457998d0d2cf502734932373525f24f12be502f9ff4d9b64cb2a0340b89,Clothing_Shoes_and_Jewelry,B0C5Y5NC8M,2022-09,1.0,development,3,fit_sizing,I dislike that I didn't receive the size that I ordered.,True
+8ec496f91f17f74acf958cec291010ce33e24bd29c30b19414a27ddaca3c896e,Clothing_Shoes_and_Jewelry,B07PN96XXJ,2022-06,1.0,development,10,other_unclear,CHeap asf,True
+cb6b84e4ef44293f68a4c094325febf9dbb76b0b3d6ca59c36b10989ac5ac0f1,Clothing_Shoes_and_Jewelry,B00FT71IMS,2022-12,1.0,development,10,other_unclear,"They’re scratchy, uncomfy, and literally so unflattering.",True
+df24cf5f07cf48f9be38fe230f857e8f7a62c7aa954d7daff3e2184201e14a54,Clothing_Shoes_and_Jewelry,B09ZB7S4PJ,2022-05,1.0,development,2,durability_quality,I washed it and it got a hole in it,True
+6cf72db9f2aa2814931b3be3611b908de9660f8a286a3d15f2525dfac57b1a33,Clothing_Shoes_and_Jewelry,B07SJ4TF76,2022-08,1.0,development,3,fit_sizing,It was still way too small in the arms.,True
+6c00058bf7a77664d3fc79d255e893fda41314f4aefdf4e392add99c5ddeb40f,Clothing_Shoes_and_Jewelry,B07DRRV34R,2022-09,1.0,development,2,durability_quality,the back is a different fabric and color than the front,True
+17cbb9320e2320a0b3e61e6c56b52c57e5b0b45996b2e61f0d0fee65c06ad2d6,Clothing_Shoes_and_Jewelry,B0BL3S3D8B,2022-03,1.0,development,5,shipping_damage,Everything is damage and broken,True
+ae6fba774887169b81ca8d61247e66e6b7e6f5c684e2aa0126d76e660fb13417,Clothing_Shoes_and_Jewelry,B089Y37G5Y,2023-01,1.0,development,10,other_unclear,caused a ton of pain in the arch of my foot,True
+9c880d304b12c9da05f4b0a3485a7641ed854bf150e2d7660171e6b4dc11a705,Clothing_Shoes_and_Jewelry,B091F4LQWS,2022-04,1.0,development,3,fit_sizing,it was extremely tight for a 2x tall,True
+4353ce896c9cbc89ed3be76406eb31f621fd7d95b7cdff67ce532b39a21bf4c0,Clothing_Shoes_and_Jewelry,B07W6QGBWL,2022-02,1.0,development,3,fit_sizing,"I picked the wrong size , had to return",True
+4dd5f90c7b5901c1514d438b5b86be9ee0e15380f4e4b2f9a51b951996a2f2f0,Clothing_Shoes_and_Jewelry,B0C5NBMPXV,2023-03,1.0,development,3,fit_sizing,These are sized differently and a 3  X is not a 3x,True
+535a1f66dbdfdb3b2739200dcaca5cc16dabb780cee85cc71ead9900eb551676,Clothing_Shoes_and_Jewelry,B09MBP5NKC,2022-06,1.0,development,4,performance,This provides  NO support for anything larger than a DD.,True
+b76ba73d95a60fd2b4ce3a57efdc86107d0ea87af1a204d3c38f6492307b975c,Clothing_Shoes_and_Jewelry,B07RJ852PF,2022-12,1.0,development,4,performance,It flattens my BUTT MY BELLY JUST STOOD OUT,True
+27b71c4619549e405f89ace4a5d1ee9853456f44463f9e7de02411922504f544,Clothing_Shoes_and_Jewelry,B09MJVLCGH,2022-02,1.0,development,3,fit_sizing,I ordered a size 5 and received a size 9M.,True
+de8a26a3bb9dcbe703bad96e98015de4ffcca68afc3f5d447a4d44c8e7770713,Electronics,B0C338S8M7,2022-12,2.0,evaluation,4,performance,It dies very quickly and sounds so bad,True
+dd247c5dc4fcc7261fa1399350a74e49aba7724bfb77f9621cc6108b320cdad8,Electronics,B0C1VP1GGK,2022-06,2.0,evaluation,7,service_value,The worst part is the customer service.,True
+805a43a796b2b5e9859afa2347c7f9c7f5950148650df15dcd21cfd26e7ff15e,Electronics,B0C7HW72LR,2023-08,2.0,evaluation,4,performance,If your within 20 feet your fine. If not forget it.,True
+d0425adcc2deb60898d85e2785720f5703cbe2c33b746adeccba4b5d2fd0f241,Electronics,B07YCS8J8F,2022-05,2.0,evaluation,1,functional_failure,Can not get them to pair together,True
+b6931756caa9d3e92102cf2972a63f579d05387791af642ffca60a38f0781c98,Electronics,B0BKP11CMJ,2022-10,2.0,evaluation,6,description_mismatch,they only last between two to five hours but the description says otherwise,True
+083033b3af4799c141fd9cf136da1e3368816ed38a3d0e1fbf048713dcb67c0f,Electronics,B07KG7BLFD,2023-01,2.0,evaluation,2,durability_quality,Very unreliable material,True
+1f32dbac19729ddc6f7152fcf3ba1f966fc3d0bbe8adb0260ba5969479480094,Electronics,B0BM2YG2K7,2022-07,2.0,evaluation,4,performance,this thing DRAINS batteries,True
+ce574e6e515ff5ca44a2007ba9fd79cf65cdb23ba465af2d8610c9e2f675dfa2,Electronics,B092JKFZPH,2023-02,2.0,evaluation,4,performance,the steps are way off,True
+d860ce08f71589671ef0ed01b56e6eae43ac8522e941ea8053155d2a90784e97,Electronics,B08CGJ721T,2022-04,2.0,evaluation,10,other_unclear,Es muy fuerte y mis oídos no los aguantan más de 10 minutos,True
+915981347653045bdd85777d2573432bd875dc629b3dbec7bcbb0639c2b6ce33,Electronics,B014YN7LVE,2022-04,2.0,evaluation,1,functional_failure,VIRUS INFECTED,True
+9fa20264fd1ee44b61eb247220af10775c79f7f5821d4125a50cf17f55cd25c8,Electronics,B08P1GWQDB,2022-11,2.0,development,1,functional_failure,Sounds played over it keep cutting out.,True
+30f4da51596b3b3cc5dfa1d45c0a7373c11a3b2568ff43eb01377f76f042260d,Electronics,B07N8VFFNS,2022-03,2.0,development,4,performance,the battery won’t stay charged,True
+f7cb3cde3b1251a1a97f51548e2cba8f3151723666e868813e008c2d24270d78,Electronics,B07J38VMPN,2023-04,2.0,development,3,fit_sizing,This product does not fit!,True
+e81381aae4787a352b9953bc8e93ff7f84c65b7c3fab784661a609c2f352acf0,Electronics,B00BIFNTMC,2023-01,2.0,development,4,performance,this thing had so much play in the mouse it was impossible to use.,True
+c6178f2a2545f16d4c402de7c2e098c352c0e20154beeaf27f54547a06344073,Electronics,B07YCS8J8F,2022-08,2.0,development,1,functional_failure,The left one doesn't work properly.,True
+655831e464573c7c57496e6c5fe3a84377e744d95e78062c1b3780c25b9cc223,Electronics,B083ZJYDRV,2022-12,2.0,development,9,usability_setup,how difficult it is to get your device into the holder,True
+87c6377444fd86c82925d36aa8763ffa2e9de24f41a41281fcfce59b0ac80123,Electronics,B08F6GPRH6,2022-04,2.0,development,4,performance,Detection range is only 20 feet.,True
+68c0b78b2f237ac26a5134b9216a47b3400339224a45f08f8cd23e9b1707416e,Electronics,B08F6GPRH6,2022-12,2.0,development,4,performance,it either takes forever to load or says live view failed,True
+454a1d5d22d38ad1cb5c19bbfd42344a640c6f71a2f1a92c95776e5b7a19d8eb,Electronics,B08CGQX4G9,2022-12,2.0,development,7,service_value,lousy customer support from JBL,True
+645e6feaf527f762ecae8829b896e894598706880455b0e921ed77ce03f0fc8e,Electronics,B0BL5YHZPC,2022-08,2.0,development,2,durability_quality,Can't recommend this if it doesn't work after a year,True
+85dec79bc20ed933e0d78a5c75b060aa5bcf08933d44e6fad8ebe5067342fa70,Electronics,B0BL5YHZPC,2022-01,2.0,development,3,fit_sizing,"Don’t fit ear , fall out",True
+c79448af2323077a004c4cd77dbf1a7a876a5b5d261dd10ca2974f2795460ccc,Electronics,B0B4SWZTZ1,2022-01,2.0,development,4,performance,This mouse is slow to respond,True
+a20e3c9e9981f1cd87e11331074e17fe160df03328fe015984808699c3cf18fd,Electronics,B08P1GWQDB,2022-01,2.0,development,1,functional_failure,"Next time, back to device not recognized.",True
+7a505e708a7b1dc4d27df0b44b9a37e4c502654e76cf50301249f8fbb9f16aca,Electronics,B0BWD4WGJB,2023-02,2.0,development,4,performance,The motion detection does not always activate when it should,True
+6e0e859d66e79065aa82cfc1327f06b10b51752871d9e52ae564b00aa2bb6866,Electronics,B0C338S8M7,2022-02,2.0,development,4,performance,The noise cancellation is terrible.,True
+af6f908e2b0a00dd46b5586d45affc721c667e105914301dd551f394640b0ab5,Electronics,B0C338S8M7,2022-02,2.0,development,1,functional_failure,how glitchy and laggy these studio buds are,True
+2c8e79eb7ec3317a362ab69eaef17a04377ee533b4bbf0547d8c7fdefd15eedd,Electronics,B0BJXSGLFJ,2022-05,2.0,development,1,functional_failure,these will straight up cut out and need to be restarted to work,True
+2fca944a65f40ac869d22262aecb5d03122af4547f749a8c4646f6d3d16d28d4,Electronics,B08F64YM6V,2022-10,2.0,development,1,functional_failure,the camera would go offline even if it's connected to the wifi,True
+899721a66e5e637a54f294d2e617c393cd52fac89e803f49fa4eea6f622cc222,Electronics,B08F6GPRH6,2022-01,2.0,development,1,functional_failure,"Now, they have stopped recording motion.",True
+9e51bd8ddfafb225e08e18ba71446d21fba3b640c68ee74e61f6e5f486515301,Electronics,B08F6GPRH6,2022-11,2.0,development,10,other_unclear,I can't buy the solar kit separately!,True
+ac2ed0db88ce351429bb8f6c5b5d685b6d5c5dcf410c393a6276dd15c15b03cc,Electronics,B09XSBZQVS,2022-10,2.0,development,2,durability_quality,Multiple corners have cracked off,True
+240e9b9e07f98740c0b5c66eeb60ddce0fe666ad9ce22cdb50fc27430acc0d11,Electronics,B0C33C3XFV,2022-03,2.0,development,2,durability_quality,They didn't even last a year.,True
+5e9520bdb5d34702a0e63799c3026335c101134b794910f6920c4361c4474f18,Electronics,B0BVY4JVNG,2022-03,2.0,development,2,durability_quality,The second one also stopped working after a few months.,True
+49dcc29dbef9d6c6f109749afcf003114840c9b7a388313479aa1dbe29215cc0,Electronics,B01M0GB8CC,2022-11,2.0,development,2,durability_quality,they have only been working a few months and then one side randomly goes out,True
+67664d0edcc2774327c68d9a5f1af26843cada5dae2ee7123aedb161f8ecaa65,Electronics,B08M8Y6473,2022-04,2.0,development,2,durability_quality,They don't seem to last longer than a year.,True
+cfdbe0eb5e40553f3821cc509240525e86313939cf914767f7eae6af3d005b5e,Electronics,B0BZJ9BYZ3,2022-07,2.0,development,2,durability_quality,it's very cheaply made.,True
+153079344f4a2533faf6bfc86e169eba09fc038151a60095862dc87a7cd74440,Electronics,B083ZJYDRV,2023-03,2.0,development,2,durability_quality,both broke within a year,True
+b9405977c1c019ec0431783c8117b50e1b4c867024c194bed6c58e60663e49a7,Electronics,B08DLS9V5D,2022-03,2.0,development,10,other_unclear,They hurt your ears.,True
+f9e924f644bee2d84ec784f6aeb8f81d3e6219f8209bac056024e129390cc010,Electronics,B0BM2YG2K7,2022-12,2.0,development,1,functional_failure,it glitches out sometimes,True
+eef21a8643a2513bdc44bd74422697a3f14681b663f3f415bf29124372d3ade3,Electronics,B08DLS9V5D,2022-08,2.0,development,2,durability_quality,the hinge broke on the case,True
+cdd38a7d8709f2bacb147c99f2bd65a00ebf14f7bba317cabd7efa91859c6801,Electronics,B09YGYC783,2023-04,2.0,development,4,performance,not good reception,True
+c5c089c46c32d545129f7a31d03a987eea31a15137fe9be58ecfc3d89c4552c6,Electronics,B08DLS9V5D,2022-12,2.0,development,2,durability_quality,went out of order just after 14 months,True
+5ad4e437066e093300b6f0340f674187c33a3704b5dfdd45d0e0818567951b6b,Electronics,B088NMVW4Y,2023-02,2.0,development,1,functional_failure,my order had to be replaced within limit due to a faulty scrolling ball,True
+644c6a00eb4815e00a332ca3b732888162ebfc4613ab0758ef8ac0c4fa03ae71,Electronics,B086LL8V2G,2023-02,2.0,development,2,durability_quality,died entirely too quickly,True
+f80cbd2c3366971fe161c7883460ad6d2122b96c17e103f37a8816cf38a539a0,Electronics,B08F6GPRH6,2022-07,2.0,development,1,functional_failure,the system just stopped working.,True
+e2d5d6775c7d8901571d87e18ab46e471f73cc24d7245e03bd0cb0241d9f29c9,Electronics,B092JKFZPH,2022-08,2.0,development,2,durability_quality,7/30/22 it completely stopped working.,True
+034fd9bf58110a0d1951c8a3655208aa0580cab6431ea22fa5ef361443964de7,Electronics,B08HPSGXT9,2022-01,2.0,development,9,usability_setup,having to double tap several times to get it to respond,True
+e0e8ec5a4e2a8252eeca9997bd619520b9030d1abf517a42042b1285dc66d7bf,Electronics,B0BKP11CMJ,2022-09,2.0,development,3,fit_sizing,They fall out of my ears when walking,True
+c8f38ea5e5b2a0985214a86ca5995740f55ee59a19b6f0ff2289aebc0730920b,Electronics,B0BKP11CMJ,2022-08,2.0,development,2,durability_quality,Broke in two weeks!,True
+b342293667a38ac76eaff63d947d7ab8f1eb1f9f91ff0f0e8d541edc61871916,Electronics,B088NMVW4Y,2022-02,2.0,development,2,durability_quality,started peeling off within a week or two of using it.,True

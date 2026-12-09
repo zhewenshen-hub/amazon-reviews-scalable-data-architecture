@@ -1,0 +1,4 @@
+category,product_count,mean_reviews,max_reviews,q1,median_reviews,q3,p99_reviews
+Clothing_Shoes_and_Jewelry,7216886,9.054629101803743,311594,1,1,3,123
+Electronics,1609860,26.964440386120533,176347,1,3,9,387
+Home_and_Kitchen,3734414,17.871065982507563,83883,1,2,7,254

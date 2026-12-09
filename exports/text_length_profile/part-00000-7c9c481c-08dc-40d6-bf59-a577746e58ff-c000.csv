@@ -1,0 +1,4 @@
+category,avg_length,max_length,median_length,p95_length,p99_length
+Clothing_Shoes_and_Jewelry,147.13652779274506,32959,91,463,880
+Electronics,241.4575432029331,35208,122,843,1899
+Home_and_Kitchen,178.8737938329819,30981,107,572,1160

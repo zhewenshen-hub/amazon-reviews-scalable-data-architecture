@@ -1,0 +1,210 @@
+[
+  {
+    "category": "Electronics",
+    "query": "battery",
+    "returned_documents": 5,
+    "results": [
+      {
+        "category": "Electronics",
+        "parent_asin": "B0C7HW72LR",
+        "review_month": "2023-07",
+        "rating": 1.0,
+        "title": "Battery",
+        "text": "Battery does not last for 3 years.<br />App is telling me to replace battery but has not been used for 3 years only for a few months since bought item.",
+        "score": 4.994914531707764
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B07Q5C4R5C",
+        "review_month": "2023-08",
+        "rating": 2.0,
+        "title": "Battery",
+        "text": "The battery is bad never got full charged even I live it for 24 hours",
+        "score": 4.803777694702148
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B0C6FQHNCL",
+        "review_month": "2023-07",
+        "rating": 1.0,
+        "title": "Battery life is TERRIBLE.",
+        "text": "These cameras have a cool, rechargeable battery.  Unfortunately if you have much movement and want to record it all, you will be charging batteries a lot.  In our case every 4 days.  There is no provision to have a charger for the battery.  You can't have spare batteries and swap them out.  You have to charge the battery in the camera.  Really a stupid design.  Unless you are going to use these powered, DO NOT PURCHASE!!!",
+        "score": 4.456905364990234
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B00IM3P8GS",
+        "review_month": "2023-06",
+        "rating": 1.0,
+        "title": "Only for AA batteries. Not for AAA batteries",
+        "text": "I bought it thinking that it was adjustable to fit both battery sizes but I was disappointed",
+        "score": 4.423626899719238
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B0C7HW72LR",
+        "review_month": "2023-05",
+        "rating": 2.0,
+        "title": "Non replaceable battery.",
+        "text": "Great idea concept to keep track of your keys. First bought four with ability to change batteries.<br />Bought two more and learned after a year when they burned out that batteries were non-replaceable.<br />HUH…..WHAT?….WHY!!!! Since they were landfill trash, I opened it with a screw driver and discovered the interchangeable battery was a regular battery with a soldered connection.<br />After the sale of initial tile, battery companies make the money so they made them “non-battery- replaceable”.  $20 to replace the whole tile each year.<br />We’re changing to Apple Tags which have replaceable batteries.",
+        "score": 4.413105010986328
+      }
+    ]
+  },
+  {
+    "category": "Electronics",
+    "query": "stopped working",
+    "returned_documents": 5,
+    "results": [
+      {
+        "category": "Electronics",
+        "parent_asin": "B01M0GB8CC",
+        "review_month": "2023-06",
+        "rating": 1.0,
+        "title": "Will stop working",
+        "text": "They stop working I received them on May 15 they stopped working yesterday on June 16",
+        "score": 5.897133827209473
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B0BVY4JVNG",
+        "review_month": "2023-07",
+        "rating": 2.0,
+        "title": "Stopped working",
+        "text": "Stopped working after a few weeks.",
+        "score": 5.669841766357422
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B0B9WK8MCL",
+        "review_month": "2023-06",
+        "rating": 2.0,
+        "title": "Stopped working",
+        "text": "Stopped working after 6 months",
+        "score": 5.669841766357422
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B082M94GY9",
+        "review_month": "2023-08",
+        "rating": 1.0,
+        "title": "Stopped working",
+        "text": "after 1 month it stopped working",
+        "score": 5.669841766357422
+      },
+      {
+        "category": "Electronics",
+        "parent_asin": "B00IM3P8GS",
+        "review_month": "2023-07",
+        "rating": 1.0,
+        "title": "Stopped working",
+        "text": "The charger stopped working after 4 months",
+        "score": 5.608409404754639
+      }
+    ]
+  },
+  {
+    "category": "Home_and_Kitchen",
+    "query": "broken",
+    "returned_documents": 5,
+    "results": [
+      {
+        "category": "Home_and_Kitchen",
+        "parent_asin": "B07M9XPWXT",
+        "review_month": "2023-07",
+        "rating": 1.0,
+        "title": "Broken",
+        "text": "One of them arrived broken.",
+        "score": 5.563297271728516
+      },
+      {
+        "category": "Home_and_Kitchen",
+        "parent_asin": "B07M9XPWXT",
+        "review_month": "2023-06",
+        "rating": 2.0,
+        "title": "Broken",
+        "text": "Recieved my tables and one table is broken. Not worth doing a return.",
+        "score": 5.269094467163086
+      },
+      {
+        "category": "Home_and_Kitchen",
+        "parent_asin": "B0C2VLCNMQ",
+        "review_month": "2023-04",
+        "rating": 1.0,
+        "title": "Broken",
+        "text": "Product arrived broken. I have no choice but to use it since the event is in two days. Very Disappointed.",
+        "score": 5.0756425857543945
+      },
+      {
+        "category": "Home_and_Kitchen",
+        "parent_asin": "B082PZB69S",
+        "review_month": "2023-07",
+        "rating": 1.0,
+        "title": "Arrived broken",
+        "text": "The item arrived broken and I had to send it back..",
+        "score": 4.950711250305176
+      },
+      {
+        "category": "Home_and_Kitchen",
+        "parent_asin": "B0BG3DHNZ8",
+        "review_month": "2023-07",
+        "rating": 1.0,
+        "title": "Broken after 6 weeks",
+        "text": "purchased this 6 weeks ago and it’s already broken.  Costumer service is a nightmare to speak with. Done with Keurig.",
+        "score": 4.135442733764648
+      }
+    ]
+  },
+  {
+    "category": "Clothing_Shoes_and_Jewelry",
+    "query": "too small",
+    "returned_documents": 5,
+    "results": [
+      {
+        "category": "Clothing_Shoes_and_Jewelry",
+        "parent_asin": "B07CHT2DV2",
+        "review_month": "2023-05",
+        "rating": 2.0,
+        "title": "Too small",
+        "text": "It was too, too, small for the size they said it was.",
+        "score": 8.121098518371582
+      },
+      {
+        "category": "Clothing_Shoes_and_Jewelry",
+        "parent_asin": "B07PYB8F1G",
+        "review_month": "2023-07",
+        "rating": 2.0,
+        "title": "Too small",
+        "text": "Not as expected. Too small. Cheap material",
+        "score": 7.774945259094238
+      },
+      {
+        "category": "Clothing_Shoes_and_Jewelry",
+        "parent_asin": "B06XZM8QSQ",
+        "review_month": "2023-05",
+        "rating": 1.0,
+        "title": "Too small",
+        "text": "Don’t purchase. Cheap quality. Too small",
+        "score": 7.686695098876953
+      },
+      {
+        "category": "Clothing_Shoes_and_Jewelry",
+        "parent_asin": "B08D3J5JKG",
+        "review_month": "2023-04",
+        "rating": 1.0,
+        "title": "Too small",
+        "text": "I ordered a size bigger than my normal size and the product is too small. Almost two sizes too small.. very disappointed since it’s so cute..",
+        "score": 7.672245502471924
+      },
+      {
+        "category": "Clothing_Shoes_and_Jewelry",
+        "parent_asin": "B07S3LQ9NQ",
+        "review_month": "2023-04",
+        "rating": 1.0,
+        "title": "Too small",
+        "text": "Order 1-2 sizes Larger. Much too small!!",
+        "score": 7.521820545196533
+      }
+    ]
+  }
+]

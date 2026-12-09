@@ -1,0 +1,4 @@
+category,raw_rows,corrupt_rows,missing_product_id,invalid_rating,invalid_date,missing_text,valid_before_dedup,clean_rows,duplicate_rows_removed
+Electronics,43886944,0,0,2,0,41192,43886942,43408974,477968
+Home_and_Kitchen,67409944,0,0,0,0,138835,67409944,66737959,671985
+Clothing_Shoes_and_Jewelry,66033346,0,0,0,0,102207,66033346,65346226,687120
