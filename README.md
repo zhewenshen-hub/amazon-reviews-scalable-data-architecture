@@ -490,3 +490,23 @@ from version control.
 
 The repository contains source code, documentation
 and selected aggregate analytical results.
+
+
+### Raw Data Directory Structure
+
+Upload review and metadata JSONL files to their respective GCS directories:
+
+- `gs://${BUCKET}/amazon-reviews/raw/review_categories/`
+- `gs://${BUCKET}/amazon-reviews/raw/meta_categories/`
+
+
+### Key Analytical Queries
+
+| Query | Implementation | Result |
+|---|---|---|
+| Product-month aggregation | `spark/04_join_aggregate.py` | 59,469,564 product-month records |
+| Metadata join | `spark/04_join_aggregate.py` | 100% metadata coverage by cleaned review volume; zero category-level reconciliation differences |
+| Threshold stability | `spark/03c_threshold_eda.py`, `spark/05_complex_queries.py` | 5,837 baseline candidates; sensitivity analysis across alternative thresholds |
+| Persistent-risk streak detection | `spark/05_complex_queries.py` | 5,837 flagged products; 300 prioritized products |
+| Atlas Search | `mongodb/search_reviews.py` | Four keyword queries returned five documents each |
+| Cross-engine validation | `duckdb/validate.py`, `mongodb/validate_mql.py` | 20/20 keys matched Spark; 15,951 reviews and 2,455 low-rating reviews |

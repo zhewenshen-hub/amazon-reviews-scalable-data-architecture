@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
-BASE="gs://project-90371b56-9721-4289-816-adsp32030/amazon-reviews"
+: "${BUCKET:?Please set BUCKET first}"
+BASE="gs://${BUCKET}/amazon-reviews"
 
 OUTPUT="results/engineering/storage_summary.tsv"
 

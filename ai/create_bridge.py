@@ -56,6 +56,7 @@ print("Source key validation: PASSED")
 
 # 3. Create persistent Parquet table
 output = ROOT / "processed/bridge_review_issue.parquet"
+output.parent.mkdir(parents=True, exist_ok=True)
 
 con.register("bridge_df", df)
 
