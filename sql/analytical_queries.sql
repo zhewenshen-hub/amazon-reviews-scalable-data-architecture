@@ -1,6 +1,15 @@
--- Representative SQL queries.
--- Production implementations are in spark/*.py.
--- These standalone examples have not been separately executed.
+-- Analytical SQL Reference
+--
+-- This file documents representative SQL logic
+-- implemented and executed in the PySpark pipeline.
+--
+-- Executable implementations:
+--   spark/04_join_aggregate.py
+--   spark/03c_threshold_eda.py
+--   spark/05_complex_queries.py
+--
+-- This reference file is not a standalone
+-- execution entry point.
 
 -- Q1: Product-month aggregation
 
